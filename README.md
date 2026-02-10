@@ -27,4 +27,11 @@ DreamHome/
 └── README.md        # Project documentation
 
 
+⚙️ How It Works
+
+Users visit the homepage to explore available properties
+Property cards display images, price, and location
+JavaScript handles interactions like navigation and form validation
+Users can contact for property inquiries
+
 
