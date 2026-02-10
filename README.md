@@ -12,4 +12,10 @@ The project focuses on clean UI, easy navigation, and a simple user experience u
 📄 Property information pages
 📞 Contact / inquiry section
 
+🛠️ Tech Stack
+
+HTML – Structure of the website
+CSS – Styling and layout
+JavaScript – Interactivity and basic functionality
+
 
