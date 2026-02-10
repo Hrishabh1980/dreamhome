@@ -18,4 +18,13 @@ HTML – Structure of the website
 CSS – Styling and layout
 JavaScript – Interactivity and basic functionality
 
+DreamHome/
+│
+├── index.html        # Homepage
+├── properties.html  # Property listings
+├── style.css        # Website styling
+├── script.js        # JavaScript logic
+└── README.md        # Project documentation
+
+
 
